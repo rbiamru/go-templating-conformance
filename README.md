@@ -27,24 +27,15 @@ sig-node-mini/
 
 Install dependencies:
 
-pip install pyyaml
-
-yaml
-Copy code
+`pip install pyyaml`
 
 Run the generator:
 
-python generate-jobs.py
-
-yaml
-Copy code
+`python generate-jobs.py`
 
 Generated files appear in:
 
 generated/
-
-lua
-Copy code
 
 Example output:
 
@@ -53,8 +44,6 @@ pull-ubuntu-crio-conformance-main.yaml
 ci-ubuntu-containerd-serial-release-1.33.yaml
 ci-cos-crio-feature-hugepages-main.yaml
 
-markdown
-Copy code
 
 This mimics how prowgen generates SIG Node job configs inside Kubernetes/test-infra.
 
