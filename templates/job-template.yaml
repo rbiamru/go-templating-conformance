@@ -1,0 +1,9 @@
+job_name: "${type}-${os}-${cri}-${test_type}-${branch}"
+description: "Generated SIG Node style CI job"
+
+config:
+  runtime: "${cri}"
+  operating_system: "${os}"
+  cgroup_version: "${cgroup}"
+  test_type: "${test_type}"
+  k8s_branch: "${branch}"

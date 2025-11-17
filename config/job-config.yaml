@@ -1,0 +1,28 @@
+jobs:
+  - type: ci
+    cri: containerd
+    cgroup: cgroupv2
+    os: cos
+    test_type: node-e2e
+    branch: release-1.34
+
+  - type: pull
+    cri: crio
+    cgroup: cgroupv1
+    os: ubuntu
+    test_type: conformance
+    branch: main
+
+  - type: ci
+    cri: containerd
+    cgroup: cgroupv2
+    os: ubuntu
+    test_type: serial
+    branch: release-1.33
+
+  - type: ci
+    cri: crio
+    cgroup: cgroupv1
+    os: cos
+    test_type: feature-hugepages
+    branch: main
