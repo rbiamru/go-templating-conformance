@@ -1,3 +1,4 @@
+#!/usr/bin/env python3
 import yaml
 from string import Template
 import os
